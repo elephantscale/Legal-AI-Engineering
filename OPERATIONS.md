@@ -1,6 +1,6 @@
 # Project Operations
 
-**Last updated:** 2026-11-25 (claim 1 generalised; release-format division of labour recorded)
+**Last updated:** 2026-12-02 (SEALearning channel closed; reveal decks unaffected)
 **Owner:** Mark Kerzner
 **Status:** Green
 
@@ -291,8 +291,27 @@ is.** The division of labour:
 | Format | Audience | Carries |
 |---|---|---|
 | **PPTX** (`gen.sh`, Mark builds) | the human presenter, live | hand-tuned picture layout and the notes pane |
-| **reveal.js** (`gen-html.sh`) | **SeaLearning self-learners** | the slide content |
+| **reveal.js** (`gen-html.sh`) | self-paced learners — **destination now open**, see below | the slide content |
 | **Markdown** | source of truth | everything, narration included |
+
+⛔ **SEALEARNING IS CLOSED — Mark, 2026-12-02:** *"I could never understand Moshe's 'great' idea. Now
+that he charged for it, I am sure not using it."* SEALearning announced that from 2027 platform usage
+requires a credit card or loaded funds; Mark closed the channel the same day. Full reasoning in
+`Scaia-Operations/projects/sealearning-sela.md` — the short version is that the AI tutor had no moat
+and the only asset was Sela's distribution, so a channel one pays to supply is not a channel.
+
+**This changes nothing about the decks and no rebuild is needed.** The reveal build was never
+SEALearning-specific: each deck is self-contained HTML that opens in any browser from a USB stick, so
+it keeps all of its value with no platform at all. The audience row above previously read *"SeaLearning
+self-learners"*, which overstated a dependency that never existed.
+
+⬜ **One consequence to be aware of, not to act on.** The 2026-11-25 decision to leave all 159
+`Notes:` blocks in the reveal HTML rested partly on *"SeaLearning will not learn anything from notes"* —
+i.e. a machine, not a person, was the reader. With no platform in between, any future self-paced
+distribution puts the deck **directly in front of a human**, who can press <kbd>S</kbd> or view source
+and read the instructor narration. That was already written down as the condition that reopens the
+question; it is now more likely to be met, not less. **Still not to be raised again until Mark picks a
+distribution route for self-paced Legal AI.** `--no-notes` on `gen-html.sh` remains a one-line change.
 
 Three consequences a future session should not try to improve away:
 
